@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -13,16 +14,63 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
-</head>
 
+  <style>
+    .video-coming-soon {
+      min-height: 230px;
+      padding: 2.5rem;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem;
+      text-align: center;
+      background: #e5e9df;
+      border: 1px solid #cdd5c9;
+    }
+
+    .video-coming-soon .coming-soon-label {
+      margin: 0;
+      color: #566447;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .video-coming-soon h3 {
+      margin: 0;
+      color: #173e4b;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+      font-weight: 600;
+    }
+
+    .video-coming-soon .coming-soon-description {
+      max-width: 620px;
+      margin: 0;
+      color: #344b4d;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    @media (max-width: 600px) {
+      .video-coming-soon {
+        min-height: 200px;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
 
 <body class="videos-page">
 
   <header class="site-header">
 
     <div class="brand">
-  <a href="index.html"><img src="emblem.png" alt="FOODPOWER emblem"> FOODPOWER</a>
-</div>
+      <a href="index.html"><img src="emblem.png" alt="FOODPOWER emblem"> FOODPOWER</a>
+    </div>
 
     <nav>
       <a href="collections.html">Collections</a>
@@ -33,7 +81,6 @@
     </nav>
 
   </header>
-
 
   <main>
 
@@ -48,12 +95,12 @@
         archaeological materials, laboratory approaches, and questions
         investigated through FOODPOWER.
       </p>
-                 <p class="lead">
-      Videos will be recorded throughout the course of the project.
+
+      <p class="lead">
+        Videos will be recorded throughout the course of the project.
       </p>
 
     </section>
-
 
     <section class="section">
 
@@ -67,12 +114,16 @@
         proteomics, and experimental archaeology.
       </p>
 
-      <div class="video-placeholder">
-        <p>LABORATORY VIDEO</p>
+      <div class="video-coming-soon">
+        <p class="coming-soon-label">Laboratory videos</p>
+        <h3>Coming soon</h3>
+        <p class="coming-soon-description">
+          Videos will be added as laboratory work progresses, including analyses
+          carried out as part of FOODPOWER at the University of York.
+        </p>
       </div>
 
     </section>
-
 
     <section class="section">
 
@@ -85,12 +136,16 @@
         broader archaeological research that informs the project.
       </p>
 
-      <div class="video-placeholder">
-        <p>RESEARCH VIDEO</p>
+      <div class="video-coming-soon">
+        <p class="coming-soon-label">Research presentations</p>
+        <h3>Coming soon</h3>
+        <p class="coming-soon-description">
+          Recorded talks, seminars, and presentations will appear here as they
+          become available.
+        </p>
       </div>
 
     </section>
-
 
     <section class="section">
 
@@ -104,12 +159,16 @@
         scientific approaches accessible to broader audiences.
       </p>
 
-      <div class="video-placeholder">
-        <p>OUTREACH VIDEO</p>
+      <div class="video-coming-soon">
+        <p class="coming-soon-label">Public engagement</p>
+        <h3>Coming soon</h3>
+        <p class="coming-soon-description">
+          Videos for wider audiences will be added as the project develops and
+          new research stories are ready to share.
+        </p>
       </div>
 
     </section>
-
 
     <section class="section closing">
 
@@ -128,7 +187,6 @@
 
   </main>
 
-
   <footer>
 
     <p>
@@ -137,6 +195,6 @@
 
   </footer>
 
-
 </body>
 </html>
+
