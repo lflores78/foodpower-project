@@ -1196,10 +1196,11 @@ nav a {
 }
 
 
+
 .people-grid img {
-    height: 180px;
+    height: 220px;
     width: auto;
-    max-width: 230px;
+    max-width: 260px;
     object-fit: contain;
     object-position: left center;
     display: block;
