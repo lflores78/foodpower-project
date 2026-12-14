@@ -1182,3 +1182,29 @@ nav a {
   }
 
 }
+
+/* Scientific collaborators: two-column layout */
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    align-items: start;
+}
+
+.people-grid article {
+    min-width: 0;
+}
+
+.people-grid img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Single column on mobile */
+@media (max-width: 700px) {
+    .people-grid {
+        grid-template-columns: 1fr;
+    }
+}
